@@ -1,0 +1,2 @@
+from pathlib import Path
+s=Path('MainActivity.java').read_text(encoding='utf8');assert not any(t in s for t in ['Key.VALUE','HOMEPLAY_DISCOVER','/api/','8097','8098','session(','Bearer ']);assert 'Dlna' in s and 'Uri.parse(current.optString("url"))' in s;print('Integração DLNA sem servidor legado OK')
